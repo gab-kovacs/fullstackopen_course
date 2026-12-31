@@ -4,5 +4,25 @@ Create a similar diagram depicting the situation where the user creates a new no
 sequenceDiagram
     participant browser
     participant server
-    browser->>server: GET
+    browser->>server: POST studies.cs.helsinki.fi/exampleapp/new_note
+    activate server
+    server->>browser: 302: redirect to /exampleapp/notes
+    deactivate server
+    browser->>server: GET studies.cs.helsinki.fi/exampleapp/notes
+    activate server
+    server->>browser: HTML page
+    deactivate server
+    browser->>server: GET studies.cs.helsinki.fi/exampleapp/main.css
+    activate server
+    server->>browser: CSS file
+    deactivate server
+    browser->>server: GET studies.cs.helsinki.fi/exampleapp/main.js
+    activate server
+    server->>browser: JavaScript source file
+    deactivate server
+    browser->>server: GET studies.cs.helsinki.fi/exampleapp/data.json
+    activate server
+    server->>browser: JSON data file
+    deactivate server   
+    
 ```
