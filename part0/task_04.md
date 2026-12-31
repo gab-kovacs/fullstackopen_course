@@ -20,11 +20,11 @@ sequenceDiagram
     activate server
     server-->>browser: JavaScript source file
     deactivate server
-    note right to browser: Browser starts executing the source file and fetches the JSON data file
+    note right of browser: Browser starts executing the source file and fetches the JSON data file
     browser->>server: GET studies.cs.helsinki.fi/exampleapp/data.json
     activate server
     server-->>browser: JSON data file
     deactivate server
-    note right to browser: Browser processes the data file and updates the rendered page
+    note right of browser: Browser processes the data file and updates the rendered page
     
 ```
