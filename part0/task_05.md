@@ -4,22 +4,17 @@ Create a diagram depicting the situation where the user goes to the single-page 
 sequenceDiagram
     participant browser
     participant server
-    note right of browser: Save button is clicked
-    browser->>server: POST studies.cs.helsinki.fi/exampleapp/new_note (payload: text field content)
+    browser->>server: GET studies.cs.helsinki.fi/exampleapp/spa
     activate server
-    server-->>browser: 302: redirect to /exampleapp/notes
-    deactivate server
-    browser->>server: GET studies.cs.helsinki.fi/exampleapp/notes
-    activate server
-    server-->>browser: HTML page
+    server-->>browser: HTML document
     deactivate server
     browser->>server: GET studies.cs.helsinki.fi/exampleapp/main.css
     activate server
     server-->>browser: CSS file
     deactivate server
-    browser->>server: GET studies.cs.helsinki.fi/exampleapp/main.js
+    browser->>server: GET studies.cs.helsinki.fi/exampleapp/spa.js
     activate server
-    server-->>browser: JavaScript source file
+    server-->>browser: JavaScript source file (spa.js)
     deactivate server
     note right of browser: Browser starts executing the source file and fetches the JSON data file
     browser->>server: GET studies.cs.helsinki.fi/exampleapp/data.json
@@ -27,5 +22,4 @@ sequenceDiagram
     server-->>browser: JSON data file
     deactivate server
     note right of browser: Browser processes the data file and updates the rendered page
-    
 ```
