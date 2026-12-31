@@ -1,10 +1,9 @@
-'''
-mermoid
-'''
+Here is a simple flow chart:
 
-sqeuenceDiagram
-
-pariticipant browser
-participant server
-
-browser->>server: GET
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
