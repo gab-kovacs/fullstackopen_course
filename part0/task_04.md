@@ -4,7 +4,8 @@ Create a similar diagram depicting the situation where the user creates a new no
 sequenceDiagram
     participant browser
     participant server
-    browser->>server: POST studies.cs.helsinki.fi/exampleapp/new_note
+    note right of browser: Save button is clicked
+    browser->>server: POST studies.cs.helsinki.fi/exampleapp/new_note (payload: text field content)
     activate server
     server-->>browser: 302: redirect to /exampleapp/notes
     deactivate server
