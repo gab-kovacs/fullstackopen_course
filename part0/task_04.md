@@ -1,9 +1,8 @@
-Here is a simple flow chart:
+Create a similar diagram depicting the situation where the user creates a new note on the page https://studies.cs.helsinki.fi/exampleapp/notes by writing something into the text field and clicking the Save button.
 
 ```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
+sequemceDiagram
+    participant browser
+    participant server
+    browser->>server: GET
 ```
